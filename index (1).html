@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prevención del Fenómeno El Niño</title>
+  <style>
+    :root { --azul:#075985; --celeste:#e0f2fe; --oscuro:#0f2942; --blanco:#fff; }
+    * { box-sizing:border-box; }
+    body {
+      margin:0; font-family:Arial, Helvetica, sans-serif; color:var(--oscuro);
+      background:linear-gradient(180deg,#eaf8ff 0%,#f8fcff 100%); line-height:1.6;
+    }
+    header {
+      padding:56px 20px; text-align:center; color:white;
+      background:linear-gradient(135deg,#075985,#0284c7);
+    }
+    header h1 { margin:0 0 12px; font-size:clamp(2rem,5vw,3.2rem); }
+    header p { max-width:720px; margin:auto; font-size:1.08rem; }
+    main { width:min(1000px,92%); margin:32px auto 56px; }
+    section { margin:28px 0; }
+    h2 { color:#075985; margin-bottom:12px; }
+    .intro, .tip, .source {
+      background:white; border-radius:16px; padding:22px;
+      box-shadow:0 5px 18px rgba(7,89,133,.08);
+    }
+    .tips { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .tip h3 { margin:0 0 8px; color:#0369a1; }
+    .sources { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
+    .source { display:flex; flex-direction:column; align-items:flex-start; }
+    .source p { flex:1; margin-top:6px; }
+    .button {
+      display:inline-block; margin-top:12px; padding:11px 17px; border-radius:9px;
+      background:#0284c7; color:white; text-decoration:none; font-weight:bold;
+    }
+    .button:hover { background:#075985; }
+    .notice { border-left:5px solid #0284c7; background:var(--celeste); padding:16px 18px; border-radius:8px; }
+    footer { text-align:center; padding:22px; background:#082f49; color:white; }
+    a:focus { outline:3px solid #f59e0b; outline-offset:3px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Prevención del Fenómeno El Niño</h1>
+    <p>Infórmate, prepárate y protege a tu familia y comunidad. Consulta siempre las recomendaciones y alertas de las instituciones oficiales del Perú.</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>¿Por qué debemos prevenir?</h2>
+      <p>El Fenómeno El Niño puede favorecer lluvias intensas y aumentar el riesgo de inundaciones, huaicos y deslizamientos en distintas zonas del país. La prevención ayuda a reducir los daños y proteger la vida.</p>
+    </section>
+
+    <section>
+      <h2>¿Cómo podemos prepararnos?</h2>
+      <div class="tips">
+        <article class="tip"><h3>1. Manténte informado</h3><p>Revisa los avisos meteorológicos y comunicados oficiales. No compartas rumores ni alertas sin verificar.</p></article>
+        <article class="tip"><h3>2. Prepara una mochila de emergencia</h3><p>Incluye agua, alimentos no perecibles, linterna, radio, botiquín, documentos protegidos y artículos esenciales.</p></article>
+        <article class="tip"><h3>3. Limpia y protege tu vivienda</h3><p>Mantén libres las canaletas y desagües. No arrojes basura en ríos, acequias ni quebradas.</p></article>
+        <article class="tip"><h3>4. Identifica zonas seguras</h3><p>Reconoce las rutas de evacuación y evita vivir o permanecer cerca de cauces, quebradas y zonas propensas a inundaciones.</p></article>
+        <article class="tip"><h3>5. Ten un plan familiar</h3><p>Acuerda cómo comunicarse, dónde reunirse y qué hacer si ocurre una emergencia.</p></article>
+        <article class="tip"><h3>6. Sigue a las autoridades</h3><p>Ante una alerta o evacuación, conserva la calma y cumple las indicaciones de Defensa Civil y las autoridades locales.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Enlaces a páginas oficiales</h2>
+      <p>Presiona cualquiera de estos botones para abrir información oficial sobre el clima, el monitoreo de El Niño y la preparación ante emergencias.</p>
+      <div class="sources">
+        <article class="source">
+          <h3>SENAMHI</h3>
+          <p>Consulta pronósticos, avisos meteorológicos e información sobre las condiciones del tiempo y el Fenómeno El Niño.</p>
+          <a class="button" href="https://www.gob.pe/senamhi" target="_blank" rel="noopener noreferrer">Visitar SENAMHI ↗</a>
+        </article>
+        <article class="source">
+          <h3>INDECI</h3>
+          <p>Revisa la campaña “Preparados ante el Fenómeno El Niño” y sus recomendaciones para prevenir y responder ante lluvias intensas.</p>
+          <a class="button" href="https://www.gob.pe/institucion/indeci/campa%C3%B1as/143492-preparados-ante-el-fenomeno-el-nino" target="_blank" rel="noopener noreferrer">Visitar INDECI ↗</a>
+        </article>
+        <article class="source">
+          <h3>ENFEN</h3>
+          <p>Consulta comunicados e informes técnicos sobre el monitoreo y la evolución del Fenómeno El Niño en el Perú.</p>
+          <a class="button" href="https://enfen.imarpe.gob.pe/" target="_blank" rel="noopener noreferrer">Visitar ENFEN ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="notice">
+      <strong>Recuerda:</strong> esta página es un material informativo. Para conocer alertas y medidas vigentes, consulta directamente los canales oficiales y sigue las instrucciones de las autoridades de tu localidad.
+    </section>
+  </main>
+
+  <footer>
+    <p>La prevención comienza con información confiable. ¡Preparémonos hoy!</p>
+  </footer>
+</body>
+</html>
